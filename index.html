@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>捕捉一只贝可可</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>捕捉一只贝可可</h1>
+            <p class="subtitle">点击小圆点，围住可爱的贝可可！</p>
+            <div class="info">
+                <span class="steps">步数: <span id="stepCount">0</span></span>
+                <button id="restartBtn">重新开始</button>
+            </div>
+        </header>
+        
+        <div class="game-board" id="gameBoard">
+            <!-- 游戏网格将由JS生成 -->
+        </div>
+        
+        <div class="result" id="result">
+            <div class="result-content">
+                <h2 id="resultTitle"></h2>
+                <p id="resultMessage"></p>
+                <button id="playAgain">再玩一次</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
